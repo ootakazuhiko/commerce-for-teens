@@ -1,0 +1,46 @@
+<svg font-family="Noto Sans CJK JP" height="431" text-anchor="middle" viewBox="0 0 470 431" width="470" xmlns="http://www.w3.org/2000/svg">
+<path d="M170 26H297l-7 -5m7 5l-7 5" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="235" y="20">パン</text>
+<path d="M300 61H173l7 -5m-7 5l7 5" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="235" y="55">注文・仕入れ代</text>
+<path d="M325 77V198l-5 -7m5 7l5 -7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="359" y="120">商品</text>
+<path d="M446 202V81l-5 7m5 -7l5 7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="410" y="162">代金</text>
+<path d="M66 202V118H283V72H298l-7 -5m7 5l-7 5" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="171" y="110">融資（貸す）</text>
+<path d="M306 77V159H125V198l-5 -7m5 7l5 -7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="210" y="179">返済・利息</text>
+<path d="M425 271V353l-5 -7m5 7l5 -7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="397" y="320">税金</text>
+<path d="M78 357V310H233V243H297l-7 -5m7 5l-7 5" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="152" y="303">公共サービス</text>
+<rect fill="#1a4561" height="69" rx="8" width="170" x="0" y="8">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="85.0" y="35">工房</text>
+<text fill="white" font-size="13" x="85.0" y="59">パンを焼く</text>
+<rect fill="#00766d" height="69" rx="8" width="170" x="300" y="8">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="385.0" y="35">パン屋</text>
+<text fill="white" font-size="13" x="385.0" y="59">注文して売る</text>
+<rect fill="#a54721" height="69" rx="8" width="170" x="300" y="202">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="385.0" y="229">家庭</text>
+<text fill="white" font-size="13" x="385.0" y="253">買う・働く</text>
+<rect fill="#1a4561" height="69" rx="8" width="170" x="0" y="202">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="85.0" y="229">銀行</text>
+<text fill="white" font-size="13" x="85.0" y="253">お金を貸す</text>
+<rect fill="#00766d" height="69" rx="8" width="470" x="0" y="357">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="235.0" y="384">国・自治体</text>
+<text fill="white" font-size="13" x="235.0" y="408">税金などを使い、道路や学校を整える</text>
+</svg>

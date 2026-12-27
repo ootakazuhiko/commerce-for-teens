@@ -1,0 +1,79 @@
+<svg aria-label="比較図" height="253" role="img" viewBox="0 0 460 253" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="59.0" y="229">0</text>
+<path d="M59.0 49L59.0 209" stroke="#c6d4d4" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="146.0" y="229">30</text>
+<path d="M146.0 49L146.0 209" stroke="#c6d4d4" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="233.0" y="229">60</text>
+<path d="M233.0 49L233.0 209" stroke="#c6d4d4" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="320.0" y="229">90</text>
+<path d="M320.0 49L320.0 209" stroke="#c6d4d4" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="407.0" y="229">120</text>
+<path d="M407.0 49L407.0 209" stroke="#c6d4d4" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="210.0">0</text>
+<path d="M54 205.0L418 205.0" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="184.66666666666666">1</text>
+<path d="M54 179.66666666666666L418 179.66666666666666" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="159.33333333333334">2</text>
+<path d="M54 154.33333333333334L418 154.33333333333334" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="134.0">3</text>
+<path d="M54 129.0L418 129.0" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="108.66666666666667">4</text>
+<path d="M54 103.66666666666667L418 103.66666666666667" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="83.33333333333333">5</text>
+<path d="M54 78.33333333333333L418 78.33333333333333" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="end" x="44" y="58.0">6</text>
+<path d="M54 53.0L418 53.0" stroke="#b8c9c9" stroke-width="1">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="57" y="23">累計（万円）</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="439" y="229">日</text>
+<text fill="#00746c" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="205" y="23">● １日500円</text>
+<path d="M59.0 205.0L146.0 167.0" stroke="#00746c" stroke-width="3">
+</path>
+<path d="M146.0 167.0L233.0 129.0" stroke="#00746c" stroke-width="3">
+</path>
+<path d="M233.0 129.0L320.0 91.0" stroke="#00746c" stroke-width="3">
+</path>
+<path d="M320.0 91.0L407.0 53.0" stroke="#00746c" stroke-width="3">
+</path>
+<rect fill="#00746c" height="8" rx="4" width="8" x="55.0" y="201.0">
+</rect>
+<rect fill="#00746c" height="8" rx="4" width="8" x="142.0" y="163.0">
+</rect>
+<rect fill="#00746c" height="8" rx="4" width="8" x="229.0" y="125.0">
+</rect>
+<rect fill="#00746c" height="8" rx="4" width="8" x="316.0" y="87.0">
+</rect>
+<rect fill="#00746c" height="8" rx="4" width="8" x="403.0" y="49.0">
+</rect>
+<text fill="#ba5027" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="346" y="23">■ １日250円</text>
+<path d="M59.0 205.0L146.0 186.0" stroke="#ba5027" stroke-width="3">
+</path>
+<path d="M146.0 186.0L233.0 167.0" stroke="#ba5027" stroke-width="3">
+</path>
+<path d="M233.0 167.0L320.0 148.0" stroke="#ba5027" stroke-width="3">
+</path>
+<path d="M320.0 148.0L407.0 129.0" stroke="#ba5027" stroke-width="3">
+</path>
+<rect fill="#ba5027" height="8" rx="0" width="8" x="55.0" y="201.0">
+</rect>
+<rect fill="#ba5027" height="8" rx="0" width="8" x="142.0" y="182.0">
+</rect>
+<rect fill="#ba5027" height="8" rx="0" width="8" x="229.0" y="163.0">
+</rect>
+<rect fill="#ba5027" height="8" rx="0" width="8" x="316.0" y="144.0">
+</rect>
+<rect fill="#ba5027" height="8" rx="0" width="8" x="403.0" y="125.0">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="355" y="122">機械代３万円</text>
+</svg>

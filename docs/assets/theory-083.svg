@@ -1,0 +1,14 @@
+<svg aria-label="比較図" height="104" role="img" viewBox="0 0 460 104" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="32">150円の店</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="10">
+</rect>
+<rect fill="#00746c" height="30" rx="5" width="240.0" x="133" y="10">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="32">50円</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="80">130円の店</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="58">
+</rect>
+<rect fill="#173950" height="30" rx="5" width="144.0" x="133" y="58">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="80">30円</text>
+</svg>

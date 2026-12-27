@@ -1,0 +1,47 @@
+
+@page{size:148mm 210mm;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#18354a;font:10.3pt/1.55 'Noto Sans CJK JP'}
+section{height:209.8mm;padding:11mm 11mm 14mm;position:relative;break-after:page}
+header,footer{display:flex;justify-content:space-between;letter-spacing:1px;font:bold 9pt 'Noto Sans CJK JP';color:#00766d}
+header{border-top:4px solid;padding-top:7px}
+footer{position:absolute;bottom:8mm;left:11mm;right:11mm;border-top:1px solid #b6d2ce;padding-top:5px}
+h1{font: bold 18pt/1.4 'Noto Sans CJK JP';margin:17px 0 10px}
+h2{font-size:12pt;margin:17px 0 4px;color:#00766d}
+p{margin:6px 0 11px}
+aside,article{background:#e8f5f1;padding:12px 14px;margin:14px 0;border-radius:7px}
+article{background:#fff1d8}
+b{color:#a44518}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:10pt}
+td{padding:6px 5px;border-bottom:1px solid #cddddd}
+td:first-child{font-weight:bold;white-space:nowrap;color:#00766d}
+tr:first-child td{background:#18354a;color:white}
+strong{font-size:15pt}
+small{font-size:9pt;display:block}
+div{display:flex;gap:4px;margin:14px 0}
+div span{flex:1;text-align:center;padding:10px 0;background:#18354a;color:white;border-radius:5px}
+div strong{color:#ffda90}
+a{color:#00766d}
+
+
+section:first-of-type{background:#12384a;color:white;padding:14mm}
+section:first-of-type h1{font-size:26pt;margin:30px 0 8px;line-height:1.5}
+section:first-of-type header,section:first-of-type footer{color:#ffdc99}
+section:first-of-type p{font-size:12pt}
+section:first-of-type b{color:#ffdc99}
+aside,article{padding:10px 13px;margin:11px 0}
+a{text-decoration:none}
+h1{letter-spacing:-.4px}
+svg{display:block;margin:auto}
+ .diagram{margin:0;display:block}
+em{font-style:normal;font-weight:bold;color:#00766d}
+section:nth-of-type(3) h1{margin-bottom:5px}
+section:nth-of-type(3) p{margin:0}
+section:nth-of-type(28) h1{margin-bottom:8px}
+section:nth-of-type(28) p{margin:0}
+
+section:nth-of-type(27) td{padding:4px}
+section:nth-of-type(23) h2{margin-top:10px}
+section:nth-of-type(23) p{margin:4px 0}
+section:nth-of-type(23) div{margin:8px 0}
+section:nth-of-type(12) td,section:nth-of-type(17) td{font-size:9.5pt}

@@ -1,0 +1,36 @@
+<svg aria-label="比較図" height="212" role="img" viewBox="0 0 460 212" width="460" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#00746c" height="178" rx="5" width="90" x="3" y="16">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="48.0" y="111.0">家計</text>
+<rect fill="#173950" height="178" rx="5" width="90" x="365" y="16">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="410.0" y="111.0">企業</text>
+<path d="M98 47L360 47" stroke="#00746c" stroke-width="2">
+</path>
+<path d="M360 47L353 42" stroke="#00746c" stroke-width="2">
+</path>
+<path d="M360 47L353 52" stroke="#00746c" stroke-width="2">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="229" y="40">働く</text>
+<path d="M360 91L98 91" stroke="#ba5027" stroke-width="2">
+</path>
+<path d="M98 91L105 86" stroke="#ba5027" stroke-width="2">
+</path>
+<path d="M98 91L105 96" stroke="#ba5027" stroke-width="2">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="229" y="84">給料</text>
+<path d="M98 135L360 135" stroke="#ba5027" stroke-width="2">
+</path>
+<path d="M360 135L353 130" stroke="#ba5027" stroke-width="2">
+</path>
+<path d="M360 135L353 140" stroke="#ba5027" stroke-width="2">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="229" y="128">代金</text>
+<path d="M360 179L98 179" stroke="#00746c" stroke-width="2">
+</path>
+<path d="M98 179L105 174" stroke="#00746c" stroke-width="2">
+</path>
+<path d="M98 179L105 184" stroke="#00746c" stroke-width="2">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="229" y="172">パン</text>
+</svg>

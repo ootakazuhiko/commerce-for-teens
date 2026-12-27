@@ -1,0 +1,29 @@
+<svg aria-label="比較図" height="200" role="img" viewBox="0 0 460 200" width="460" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#173950" height="58" rx="5" width="149" x="0" y="9">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="74.5" y="44.0">注文</text>
+<rect fill="#173950" height="58" rx="5" width="149" x="153" y="9">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="227.5" y="44.0">雨　８人</text>
+<rect fill="#173950" height="58" rx="5" width="149" x="306" y="9">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="380.5" y="44.0">晴れ　12人</text>
+<rect fill="#173950" height="58" rx="5" width="149" x="0" y="71">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="74.5" y="106.0">８個</text>
+<rect fill="#00746c" height="58" rx="5" width="149" x="153" y="71">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="227.5" y="106.0">＋100円</text>
+<rect fill="#00746c" height="58" rx="5" width="149" x="306" y="71">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="380.5" y="106.0">＋100円</text>
+<rect fill="#173950" height="58" rx="5" width="149" x="0" y="133">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="74.5" y="168.0">12個</text>
+<rect fill="#ba5027" height="58" rx="5" width="149" x="153" y="133">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="227.5" y="168.0">−300円</text>
+<rect fill="#00746c" height="58" rx="5" width="149" x="306" y="133">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="380.5" y="168.0">＋300円</text>
+</svg>

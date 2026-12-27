@@ -1,0 +1,17 @@
+<svg aria-label="比較図" height="200" role="img" viewBox="0 0 460 200" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="30" y="46">昨日</text>
+<rect fill="#00746c" height="31" rx="5" width="155.0" x="221" y="24">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="410" y="46">100円</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="30" y="97">Ａ</text>
+<rect fill="#ba5027" height="31" rx="5" width="93.0" x="128.0" y="75">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="94" y="97">-60円</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="30" y="148">Ｂ</text>
+<rect fill="#00746c" height="31" rx="5" width="77.5" x="221" y="126">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="410" y="148">50円</text>
+<path d="M221 10L221 165" stroke="#173950" stroke-width="2">
+</path>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="221" y="187">０円</text>
+</svg>

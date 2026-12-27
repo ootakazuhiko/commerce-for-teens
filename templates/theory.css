@@ -1,0 +1,43 @@
+@page{size:148mm 210mm;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:13pt/1.68 "Noto Sans CJK JP";color:#173950}
+section{width:148mm;height:209.8mm;position:relative;padding:11mm 12mm 14mm;break-after:page;background:white}
+header,footer{font-weight:bold;font-size:9.4pt;display:flex;justify-content:space-between;color:#00746c}
+header{border-top:4px solid;padding-top:8px}
+footer{position:absolute;bottom:8mm;left:12mm;right:12mm;border-top:1px solid #afc8c5;padding-top:5px}
+footer a{color:inherit;text-decoration:none}
+h1{font-size:19pt;line-height:1.4;margin:22px 0 17px;letter-spacing:-.4px}
+h2{color:#00746c;font-size:13.5pt;margin:20px 0 4px}
+p{margin:8px 0 13px}
+aside{padding:14px 17px;background:#e6f4f0;border-radius:6px;margin:19px 0}
+strong{display:block;color:#00746c;margin-bottom:6px}
+a{color:#006c69;text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:11.6pt;line-height:1.55;margin:18px 0}
+td{border-bottom:1px solid #c3d6d5;padding:9px 6px}
+td:first-child{color:#00746c;font-weight:bold}
+tr:first-child td{background:#173950;color:white}
+svg{max-width:100%;display:block;margin:20px auto}
+.start,.cover{background:#15394c;color:white}
+.start h1,.cover h1{color:#ffdc99;font-size:23pt;line-height:1.45;margin:32px 0 24px}
+.cover h1{font-size:29pt}
+.start aside{color:#173950;background:#fff2d5}
+.start header,.start footer,.cover header,.cover footer,.start h2{color:#ffdc99}
+.test aside{background:#fff2da}
+.test strong{color:#a63d17}
+.end,.skip{font-size:10.6pt;border-top:1px solid #b0cbc7;padding-top:12px;margin-top:22px}
+.contents h2{margin:15px 0 5px}
+.idx{font-size:10.8pt;padding:5px 0;border-bottom:1px solid #d3e3e3}
+.idx b{color:#b2491b;margin-right:4px}
+.idx small{float:right}
+.contents a{text-decoration:none;color:#173950}
+.index{font-size:11.1pt;line-height:1.55}
+.index table{font-size:10.4pt}
+.index td{padding:7px 4px}
+.index h2{font-size:12pt;margin:13px 0 2px}
+.index p{margin:3px 0 7px}
+.compact{font-size:11.7pt}
+.compact h1{font-size:17.8pt;margin:12px 0}
+.compact aside{padding:10px 13px;margin:12px 0}
+.compact table{font-size:10.8pt;margin:10px 0}
+.compact td{padding:6px}
+.compact svg{margin:10px auto}
