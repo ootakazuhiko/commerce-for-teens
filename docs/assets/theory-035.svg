@@ -1,0 +1,27 @@
+<svg aria-label="比較図" height="210" role="img" viewBox="0 0 460 210" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="12" text-anchor="end" x="438" y="202">単位　円</text>
+<text fill="#00746c" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="104" y="23">■ 小麦</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="227" y="23">■ 加工</text>
+<text fill="#ba5027" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="350" y="23">■ 販売</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="40" y="67">農家</text>
+<rect fill="#00746c" height="37" rx="0" width="97.6" x="87" y="43">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="135.8" y="67">40</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="40" y="117">工房</text>
+<rect fill="#00746c" height="37" rx="0" width="97.6" x="87" y="93">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="135.8" y="117">40</text>
+<rect fill="#173950" height="37" rx="0" width="146.4" x="184.6" y="93">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="257.8" y="117">60</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="40" y="167">店</text>
+<rect fill="#00746c" height="37" rx="0" width="97.6" x="87" y="143">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="135.8" y="167">40</text>
+<rect fill="#173950" height="37" rx="0" width="146.4" x="184.6" y="143">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="257.8" y="167">60</text>
+<rect fill="#ba5027" height="37" rx="0" width="122.0" x="331.0" y="143">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="392.0" y="167">50</text>
+</svg>

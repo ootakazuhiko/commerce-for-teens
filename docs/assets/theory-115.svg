@@ -1,0 +1,26 @@
+<svg aria-label="比較図" height="200" role="img" viewBox="0 0 460 200" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="32">予算</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="10">
+</rect>
+<rect fill="#00746c" height="30" rx="5" width="171.42857142857142" x="133" y="10">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="32">100万円</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="80">照明と本</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="58">
+</rect>
+<rect fill="#173950" height="30" rx="5" width="171.42857142857142" x="133" y="58">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="80">100万円</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="128">点検設備</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="106">
+</rect>
+<rect fill="#00746c" height="30" rx="5" width="137.14285714285714" x="133" y="106">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="128">80万円</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="176">照明と点検</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="154">
+</rect>
+<rect fill="#173950" height="30" rx="5" width="240.0" x="133" y="154">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="176">140万円</text>
+</svg>

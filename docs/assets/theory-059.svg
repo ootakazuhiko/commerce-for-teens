@@ -1,0 +1,26 @@
+<svg aria-label="比較図" height="200" role="img" viewBox="0 0 460 200" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="32">入荷</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="10">
+</rect>
+<rect fill="#00746c" height="30" rx="5" width="240.0" x="133" y="10">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="32">8個</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="80">取り置き</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="58">
+</rect>
+<rect fill="#173950" height="30" rx="5" width="90.0" x="133" y="58">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="80">3個</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="128">店頭で販売</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="106">
+</rect>
+<rect fill="#00746c" height="30" rx="5" width="120.0" x="133" y="106">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="128">4個</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="end" x="120" y="176">まだ売れる</text>
+<rect fill="#e1ebea" height="30" rx="5" width="240" x="133" y="154">
+</rect>
+<rect fill="#173950" height="30" rx="5" width="30.0" x="133" y="154">
+</rect>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="start" x="380" y="176">1個</text>
+</svg>

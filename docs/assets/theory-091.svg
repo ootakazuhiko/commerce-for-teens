@@ -1,0 +1,24 @@
+<svg aria-label="比較図" height="210" role="img" viewBox="0 0 460 210" width="460" xmlns="http://www.w3.org/2000/svg">
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="12" text-anchor="end" x="438" y="202">単位　円</text>
+<text fill="#00746c" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="104" y="23">■ 現金</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="227" y="23">■ 売掛金</text>
+<text fill="#ba5027" font-family="Noto Sans CJK JP" font-size="16" text-anchor="middle" x="350" y="23">■ 在庫</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="40" y="67">現金販売</text>
+<rect fill="#00746c" height="37" rx="0" width="331.14285714285717" x="87" y="43">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="252.57142857142858" y="67">1900</text>
+<rect fill="#ba5027" height="37" rx="0" width="34.857142857142854" x="418.14285714285717" y="43">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="435.5714285714286" y="67">200</text>
+<text fill="#173950" font-family="Noto Sans CJK JP" font-size="15" text-anchor="middle" x="40" y="117">後払い</text>
+<rect fill="#00746c" height="37" rx="0" width="122.0" x="87" y="93">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="148.0" y="117">700</text>
+<rect fill="#173950" height="37" rx="0" width="209.14285714285714" x="209.0" y="93">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="313.57142857142856" y="117">1200</text>
+<rect fill="#ba5027" height="37" rx="0" width="34.857142857142854" x="418.1428571428571" y="93">
+</rect>
+<text fill="white" font-family="Noto Sans CJK JP" font-size="14" text-anchor="middle" x="435.57142857142856" y="117">200</text>
+<text fill="#00746c" font-family="Noto Sans CJK JP" font-size="17" text-anchor="middle" x="233" y="181">どちらも合計 2,100円</text>
+</svg>

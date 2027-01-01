@@ -1,0 +1,56 @@
+site_name: 中高生のための商学入門
+site_url: https://ootakazuhiko.github.io/commerce-for-teens/
+repo_url: https://github.com/ootakazuhiko/commerce-for-teens
+edit_uri: ''
+theme:
+  name: material
+  language: ja
+  font: false
+  palette:
+    primary: teal
+  features:
+  - navigation.tabs
+  - navigation.footer
+  - navigation.top
+plugins:
+- search:
+    lang:
+    - ja
+markdown_extensions:
+- tables
+- attr_list
+extra_css:
+- assets/books.css
+nav:
+- ホーム: index.md
+- 入門編:
+  - 全体の地図: 01-overview/index.md
+  - 経済と市場: 01-overview/01.md
+  - 店の経営: 01-overview/02.md
+  - 簿記と会計: 01-overview/03.md
+  - 金融と社会: 01-overview/04.md
+  - 情報と判断: 01-overview/05.md
+  - 店長実験・腕試し: 01-overview/06.md
+  - 用語とまとめ: 01-overview/07.md
+- 理論編:
+  - 読み方と目次: 02-theory/index.md
+  - 01　300円で何をあきらめる？: 02-theory/01.md
+  - 02　値段は誰が決める？: 02-theory/02.md
+  - 03　同じ150円でも、選ばれる店が違うのは？: 02-theory/03.md
+  - 04　パン１個から、社会にいくら生まれる？: 02-theory/04.md
+  - 05　パン屋はなぜ自分で焼かない？: 02-theory/05.md
+  - 06　誰に、どんな価値を届ける？: 02-theory/06.md
+  - 07　棚にあるのに、なぜ売れない？: 02-theory/07.md
+  - 08　人を増やしても、なぜ増産できない？: 02-theory/08.md
+  - 09　完売の記録から、何が分からない？: 02-theory/09.md
+  - 10　売上が多いのに、なぜ利益が少ない？: 02-theory/10.md
+  - 11　黒字なのに、なぜ支払えない？: 02-theory/11.md
+  - 12　オーブンを買うお金は誰が出す？: 02-theory/12.md
+  - 13　店の給料は、次に誰の売上になる？: 02-theory/13.md
+  - 14　橋の修理代は誰が負担する？: 02-theory/14.md
+  - 15　世界の小麦と近所のパンはどうつながる？: 02-theory/15.md
+  - 16　何個仕入れると後悔が少ない？: 02-theory/16.md
+  - 17　帳簿と棚の数が合わないとき、誰が困る？: 02-theory/17.md
+  - 18　仕入れ値が上がった。明日の店をどうする？: 02-theory/18.md
+  - 索引・解答・参考資料: 02-theory/19.md
+- 実践編: 04-practice/index.md

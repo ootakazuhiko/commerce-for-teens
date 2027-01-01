@@ -1,0 +1,40 @@
+<svg font-family="Noto Sans CJK JP" height="330" text-anchor="middle" viewBox="0 0 470 330" width="470" xmlns="http://www.w3.org/2000/svg">
+<path d="M70 75V120l-5 -7m5 7l5 -7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="125" y="103">予算や費用</text>
+<path d="M187 123V78l-5 7m5 -7l5 7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="239" y="101">店の値付け</text>
+<path d="M260 158H213l7 -5m-7 5l7 5" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="235" y="147">結果</text>
+<path d="M105 192V249l-5 -7m5 7l5 -7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="154" y="226">方針</text>
+<path d="M210 288H257l-7 -5m7 5l-7 5" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="235" y="279">販売</text>
+<path d="M357 253V196l-5 7m5 -7l5 7" fill="none" stroke="#426577" stroke-width="2">
+</path>
+<text fill="#18354a" font-size="13" x="403" y="225">集計</text>
+<rect fill="#1a4561" height="69" rx="8" width="458" x="6" y="6">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="235.0" y="33">経済　買う人と売る人はどう動く？</text>
+<text fill="white" font-size="13" x="235.0" y="57">家計の予算・材料の値段・ほかの店　05〜08</text>
+<rect fill="#00766d" height="69" rx="8" width="204" x="6" y="123">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="108.0" y="150">経営　決める</text>
+<text fill="white" font-size="13" x="108.0" y="174">値段・仕入れる数　09〜12</text>
+<rect fill="#a54721" height="69" rx="8" width="204" x="260" y="123">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="362.0" y="150">会計　確かめる</text>
+<text fill="white" font-size="13" x="362.0" y="174">利益・現金・在庫　13〜16</text>
+<rect fill="#00766d" height="69" rx="8" width="204" x="6" y="253">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="108.0" y="280">店の仕事　実行する</text>
+<text fill="white" font-size="13" x="108.0" y="304">注文・入荷・販売　10〜11</text>
+<rect fill="#1a4561" height="69" rx="8" width="204" x="260" y="253">
+</rect>
+<text fill="white" font-size="17" font-weight="bold" x="362.0" y="280">情報　記録する</text>
+<text fill="white" font-size="13" x="362.0" y="304">何時に何個売れた？　21</text>
+</svg>

@@ -1,0 +1,11 @@
+.md-typeset h1,.md-typeset h2 {color:#163b51;font-weight:700;line-height:1.5}
+.md-typeset h2 {border-top:2px solid #cee4dd;padding-top:1em}
+.md-typeset p {line-height:1.95}
+.md-typeset img {display:block; margin:1.4rem auto;max-width:100%;height:auto}
+.md-typeset blockquote {border:0;padding:0;color:inherit}
+.md-typeset .aside,.md-typeset .article,.stats {background:#e8f6f1;padding:.8rem;border-radius:.4rem}
+.md-typeset .article {background:#fff3dd}
+.md-typeset .aside strong {display:block;color:#00655a}
+.md-typeset .small {font-size:.72rem}
+.stats {display:flex;gap:.6em;justify-content:space-around;text-align:center;flex-wrap:wrap}
+.md-typeset .skip,.md-typeset .end {border-top:1px solid #b7d4cf;padding-top:.5rem}
