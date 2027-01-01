@@ -3,4 +3,4 @@ mkdocs-material==9.8.3
 Markdown==3.11.5
 beautifulsoup4==4.15.0
 weasyprint==70.0
-pypdf==6.21.4
+pypdf==7.2.0
