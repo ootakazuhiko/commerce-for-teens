@@ -20,6 +20,14 @@
 
 [理論編をPDFで読む（A5・160ページ）](pdf/theory.pdf){ .md-button }
 
-## [実践編　スーパーの店長になってみよう](04-practice/index.md)
+## [実践編　身近な取引から考えよう](04-practice/index.md)
 
-売れた数から、明日の仕入れを考えよう。ゲームを持っていなくても試せます。
+ステッカーを今日渡して、代金は明日。今日の売上とレジのお金は、どう違う？
+
+[関係図でお金と商品の流れを見る](04-practice/index.md#map)　／　[ステッカー店の問題を解く](pdf/practice.html#p4)
+
+家計からパン屋まで６つの実習を紙で試せます。ゲームを使う実習は任意の別冊です。
+
+[実践編をPDFで読む（A4・25ページ）](pdf/practice.pdf){ .md-button }
+
+[教材の原稿と更新履歴をGitHubで見る](https://github.com/ootakazuhiko/commerce-for-teens)

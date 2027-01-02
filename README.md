@@ -8,7 +8,10 @@
 | --- | --- | --- |
 | 入門編 | [まちのパン屋から見る経済・経営・会計](docs/01-overview/index.md) | 改訂版、28ページ |
 | 理論編 | [経済と企業活動の仕組み](docs/02-theory/index.md) | 初稿、６部18章、160ページ |
-| 実践編 | [公開中のスーパー経営教材](https://ootakazuhiko.github.io/SuperMarket-book/) | 別リポジトリ。章の対応は [実践編案内](docs/04-practice/index.md) |
+| 実践編 | [６つの実習](docs/04-practice/index.md) | [原稿](practice/front.md)・A4全25頁とP01単体４頁、採点用HTML |
+| 任意別冊 | [スーパー経営](https://ootakazuhiko.github.io/SuperMarket-book/) | 別リポジトリ |
+
+実践編の正本は practice/ のMarkdown・採点値・表示用ファイル。scripts/practice.py が既存ビルドの中で docs/pdf/ に practice と p01 のPDF・HTMLを生成します。関係図は practice/map.pdf と docs/assets/commerce-map.png の提供版をそのまま使用します。章別の番号はPDFの物理ページに合わせます。旧構成案 curriculum/02-theory.md の「実践」は任意別冊を指します。
 
 ## 編集と検証
 

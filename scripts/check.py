@@ -3,11 +3,12 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
+from pypdf import PdfReader
 
 site = Path(__file__).resolve().parents[1] / 'site'
 anchors = {}
 refs = []
-for file in site.rglob('index.html'):
+for file in [*site.rglob('index.html'), site/'pdf/practice.html', site/'pdf/p01.html']:
     dom = BeautifulSoup(file.read_bytes(), 'html.parser', from_encoding='utf-8')
     anchors[file] = {el['id'] for el in dom.select('[id]')}
     for item in dom.select('a[href], img[src], script[src], link[rel=stylesheet]'):
@@ -18,6 +19,13 @@ for file in site.rglob('index.html'):
         if dest.is_dir():
             dest /= 'index.html'
         refs.append((file, dest, unquote(link.fragment)))
+
+for name, count in [('practice',25), ('p01',4)]:
+    ids = anchors[site/'pdf'/f'{name}.html']
+    if not all(f'p{x}' in ids for x in range(1,count+1)):
+        raise ValueError(f'{name}: missing page')
+    if len(PdfReader(site/'pdf'/f'{name}.pdf').pages) != count:
+        raise ValueError(f'{name}: wrong PDF length')
 
 for file, dest, fragment in refs:
     if not dest.is_relative_to(site) or not dest.is_file():

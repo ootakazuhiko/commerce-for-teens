@@ -1,4 +1,4 @@
-"""Create both A5 books, then the static site. Run from repository root."""
+"""Build A5 books, A4 practice PDFs, offline readers and the site. Run from repository root."""
 import re
 import subprocess
 import sys
@@ -97,4 +97,7 @@ if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     for args in BOOKS:
         book(*args)
+    import practice
+    practice.build()
+    practice.build(solo=True)
     subprocess.run([sys.executable, '-m', 'mkdocs', 'build', '--strict', '--clean'], cwd=ROOT, check=True)
