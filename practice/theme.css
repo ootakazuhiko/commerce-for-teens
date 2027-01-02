@@ -1,0 +1,31 @@
+
+*{box-sizing:border-box}body{font:16px/1.8 'Noto Sans CJK JP',sans-serif;color:#1c3146;margin:0;background:#edf3f4;overflow-wrap:anywhere}main,nav{max-width:850px;margin:auto}section,nav{background:white;padding:4% 6%;margin-bottom:18px}header{color:#08685e;border-top:5px solid;padding-top:8px;font-size:.85em;font-weight:bold}header span{float:right}h2{font-size:1.6em;line-height:1.4;letter-spacing:-.03em;margin:.6em 0;color:#153558}h3{font-size:1.1em;margin:1.1em 0 .45em;border-left:4px solid #f19b42;padding-left:.55em;line-height:1.45}p,ol,ul{margin:.55em 0}ul,ol{padding-left:1.35em}li{margin:.32em 0}strong,a{color:#04635d}table{border-collapse:collapse;width:100%;font-size:.93em;line-height:1.55}th,td{text-align:left;padding:.47em .55em;border-bottom:1px solid #c9d8dd}th{background:#1c455f;color:white;font-weight:500}tr:nth-child(even){background:#eef6f4}blockquote{margin:.85em 0;background:#fff3de;padding:.5em 1em;border-left:4px solid #d97b27}code{font-size:.88em;word-break:break-all}nav a{display:inline-block;padding:.38em .65em;margin:3px;border-radius:5px;background:#e4f1ef;font-size:.9em}input{width:100%;min-width:0;padding:6px 0;text-align:right;border:1px solid #80a5ab;font-size:16px}summary{color:#04635d;cursor:pointer;padding:1em;background:#def1ed}button{font:inherit;color:white;background:#16665c;padding:6px 12px;border:0;border-radius:6px}
+@media screen and (max-width:600px){section,nav{padding:16px}h2{font-size:1.35em}table{font-size:14px;table-layout:fixed}th,td{padding:.42em .25em}header{font-size:12px}header span{float:none;display:block}.audit table th:first-child{width:19%}.audit #s5 table th:first-child{width:36%}#s2 td input{max-width:90px}body{line-height:1.73}}
+@page{size:A4;margin:15mm 16mm 16mm;@bottom-left{content:"中高生のための商学入門    /    実践編     •     試読版     v0.4";font:9pt 'Noto Sans CJK JP';color:#4d697a}@bottom-right{content:counter(page) "   /   " counter(pages);font:10pt 'Noto Sans CJK JP';color:#04635d}}
+@media print{body{background:white;font-size:11pt;line-height:1.65}.audit{font-size:10.6pt}section{padding:0;margin:0;break-before:page}section:first-child{break-before:auto}nav,button,summary{display:none}td,th{padding:.43em .55em}input{border:none;border-bottom:1px solid #557}.audit td:first-child{width:13%}.audit #s5 td:first-child{width:35%}h2{font-size:1.55em}tr{break-inside:avoid}}
+
+body{font-variant-numeric:tabular-nums}h2{letter-spacing:.01em}
+section{border-radius:6px;--accent:#006c65}
+header,h3{color:var(--accent)}
+header{border-top:5px solid var(--accent)}h3{border-color:var(--accent)}
+section[data-unit=A],section[data-unit=D]{--accent:#8a4719}
+section[data-unit=B],section[data-unit=E]{--accent:#365395}
+section[data-unit=C],section[data-unit=Z]{--accent:#644082}
+#p1[data-unit=X] h2{font-size:2.15em;border-bottom:2px solid #d69c47;padding-bottom:.45em}
+#p1[data-unit=X] td:nth-child(2){font-weight:bold;color:#006c65}
+#p1[data-unit=X] td:first-child{white-space:nowrap}#p1[data-unit=X] tr td{padding:.65em .55em}
+input{width:100%;min-width:0;max-width:7em}
+button{cursor:pointer}a:focus,input:focus,button:focus{outline:3px solid #e28e26}
+.jump{display:flex;flex-wrap:wrap;gap:1em;margin-top:18px;font-size:.88em}
+[role=status]{font-weight:bold}
+.hint{font-size:.88em;background:#ecf5f6;padding:10px}
+@media screen and (max-width:600px){#p1[data-unit=X] h2{font-size:1.5em}#p1[data-unit=X] td:first-child,#p1[data-unit=X] th:first-child{width:20%}#p1[data-unit=X] tr td{padding:.45em .3em}input{font-size:16px}section{padding:14px}h2{font-size:1.32em}td,th{font-size:14px}p{word-break:normal}#p23 td:first-child,#p23 th:first-child{width:25%}}
+@media print{.hint,.jump,[role=status]{display:none}td,th{padding:.54em .58em}body{font-size:11.4pt;line-height:1.69}#p5,#p25{font-size:10.85pt}#p5 td,#p5 th{padding:.44em .55em}#p25 li{margin:.55em 0}#p1[data-unit=X] h2{margin:1em 0 .6em}#p1[data-unit=X]{font-size:11.6pt}section{break-before:page}#p1[data-unit=X]{break-before:auto}}
+
+.world{margin:0;max-width:100%;height:auto;display:block}
+.enlarge{width:100%;overflow:auto;background:#fff}
+.enlarge:focus{outline:2px solid #126d66}
+.enlarge.open .world{min-width:800px}
+#commerce-map{scroll-margin-top:1em}
+#p5,#p2[data-unit=P]{font-size:1em}
+@media print{#p5,#p2[data-unit=P]{font-size:10.6pt}#p3[data-unit=X],#p24{font-size:10.8pt}#p5 h3,#p2[data-unit=P] h3{margin-top:.8em}}
